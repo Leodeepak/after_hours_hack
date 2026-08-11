@@ -1,0 +1,1199 @@
+/* =========================================
+   LEO DEEPAK — DIGITAL ARCHIVE
+   Completely new visual direction
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: #e8e5df;
+
+    font-family: "Space Grotesk", sans-serif;
+
+    line-height: 1.5;
+
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================
+   GLOBAL GRID
+========================= */
+
+body::before {
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    opacity: 0.06;
+
+    background-image:
+        linear-gradient(#ffffff 1px,
+            transparent 1px),
+        linear-gradient(90deg,
+            #ffffff 1px,
+            transparent 1px);
+
+    background-size: 80px 80px;
+
+    mask-image: linear-gradient(to bottom,
+            black,
+            transparent 85%);
+
+    z-index: -1;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 70px;
+
+    padding: 0 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #090909;
+
+    border-bottom: 1px solid #292929;
+
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 13px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+.brand-mark {
+    display: grid;
+
+    place-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    border: 1px solid #555;
+
+    font-size: 10px;
+}
+
+.nav-links {
+    display: flex;
+
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #777;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #fff;
+}
+
+.resume-btn {
+    padding: 8px 14px;
+
+    border: 1px solid #444;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+}
+
+.resume-btn:hover {
+    border-color: #ff4d3d;
+
+    color: #ff4d3d;
+}
+
+.menu-btn {
+    display: none;
+
+    border: 0;
+
+    background: none;
+
+    color: white;
+
+    font-size: 22px;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    width: 88%;
+
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 140px 0;
+}
+
+.section-label {
+    color: #666;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 60px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    padding-top: 170px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 360px;
+
+    gap: 80px;
+
+    align-items: end;
+}
+
+.hero h1 {
+    font-size: clamp(70px, 11vw, 170px);
+
+    line-height: 0.78;
+
+    letter-spacing: -10px;
+
+    text-transform: uppercase;
+
+    font-weight: 600;
+}
+
+.hero h1 span {
+    color: #ff4d3d;
+}
+
+.hero h1 em {
+    display: block;
+
+    color: #555;
+
+    font-style: normal;
+}
+
+.hero-text {
+    max-width: 540px;
+
+    margin-top: 55px;
+
+    color: #999;
+
+    font-size: 15px;
+}
+
+.hero-actions {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 18px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+
+    text-transform: uppercase;
+
+    border: 1px solid #444;
+
+    transition: 0.25s;
+}
+
+.btn.primary {
+    background: #e8e5df;
+
+    color: #090909;
+
+    border-color: #e8e5df;
+}
+
+.btn.primary:hover {
+    background: #ff4d3d;
+
+    border-color: #ff4d3d;
+}
+
+.btn.secondary:hover {
+    border-color: #ff4d3d;
+
+    color: #ff4d3d;
+}
+
+.status {
+    margin-top: 20px;
+
+    color: #555;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   HERO TERMINAL
+========================= */
+
+.hero-visual {
+    position: relative;
+
+    height: 400px;
+
+    display: flex;
+
+    align-items: flex-end;
+}
+
+.terminal {
+    width: 100%;
+
+    background: #101010;
+
+    border: 1px solid #303030;
+
+    border-radius: 0;
+
+    box-shadow: 12px 12px 0 #151515;
+
+    overflow: hidden;
+}
+
+.terminal-top {
+    padding: 12px;
+
+    border-bottom: 1px solid #292929;
+
+    background: #111;
+}
+
+.terminal-top span {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    margin-right: 4px;
+
+    background: #555;
+
+    border-radius: 0;
+}
+
+.terminal-top label {
+    margin-left: 15px;
+
+    color: #555;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+}
+
+.terminal-body {
+    padding: 25px;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 11px;
+
+    color: #777;
+
+    line-height: 2;
+}
+
+.cyan {
+    color: #ff4d3d;
+}
+
+.green {
+    color: #aaa;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    border-top: 1px solid #292929;
+}
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 0.7fr 1.3fr;
+
+    gap: 100px;
+}
+
+.section-heading h2 {
+    font-size: clamp(45px, 6vw, 80px);
+
+    line-height: 0.9;
+
+    letter-spacing: -5px;
+
+    text-transform: uppercase;
+}
+
+.section-heading h2 span {
+    color: #555;
+}
+
+.about-copy {
+    max-width: 650px;
+
+    color: #999;
+
+    font-size: 16px;
+}
+
+.about-copy p {
+    margin-bottom: 25px;
+}
+
+.about-copy strong {
+    color: #e8e5df;
+}
+
+.interest-strip {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 0;
+
+    margin-top: 70px;
+
+    border-top: 1px solid #292929;
+
+    border-bottom: 1px solid #292929;
+}
+
+.interest-strip span {
+    padding: 12px 18px;
+
+    border-right: 1px solid #292929;
+
+    color: #666;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+    border-top: 1px solid #292929;
+}
+
+.skills-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 0;
+
+    border-top: 1px solid #292929;
+
+    border-left: 1px solid #292929;
+}
+
+.skill-group {
+    min-height: 190px;
+
+    padding: 30px;
+
+    border-right: 1px solid #292929;
+
+    border-bottom: 1px solid #292929;
+
+    background: #090909;
+
+    transition: 0.25s;
+}
+
+.skill-group:hover {
+    background: #111;
+
+    box-shadow: inset 4px 0 #ff4d3d;
+}
+
+.skill-icon {
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 16px;
+
+    margin-bottom: 30px;
+}
+
+.skill-group h3 {
+    margin-bottom: 20px;
+
+    font-size: 18px;
+
+    text-transform: uppercase;
+}
+
+.tags {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 7px;
+}
+
+.tags span {
+    padding: 5px 8px;
+
+    border: 1px solid #333;
+
+    color: #777;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects {
+    border-top: 1px solid #292929;
+}
+
+.projects-grid {
+    display: block;
+}
+
+.project {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns: 80px 1fr 1fr;
+
+    gap: 40px;
+
+    padding: 45px 0;
+
+    border-top: 1px solid #292929;
+
+    background: transparent;
+
+    border-radius: 0;
+
+    transition: 0.3s;
+}
+
+.project:last-child {
+    border-bottom: 1px solid #292929;
+}
+
+.project:hover {
+    padding-left: 20px;
+
+    background: #0d0d0d;
+}
+
+.project.featured {
+    grid-column: auto;
+}
+
+.project-number {
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 11px;
+}
+
+.project-top {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    color: #666;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+}
+
+.project h3 {
+    margin-top: 35px;
+
+    font-size: 30px;
+
+    line-height: 1;
+
+    letter-spacing: -1px;
+
+    text-transform: uppercase;
+}
+
+.project p {
+    color: #777;
+
+    font-size: 13px;
+}
+
+.project-tags {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 5px;
+
+    margin-top: 20px;
+}
+
+.project-tags span {
+    padding: 4px 7px;
+
+    border: 1px solid #333;
+
+    color: #777;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 8px;
+}
+
+.project-links {
+    margin-top: 25px;
+}
+
+.project-links a {
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================
+   BEYOND CODE
+========================= */
+
+.beyond {
+    border-top: 1px solid #292929;
+}
+
+.beyond-grid {
+    display: grid;
+
+    grid-template-columns: 1.5fr 0.5fr;
+
+    gap: 0;
+
+    border: 1px solid #292929;
+}
+
+.story-card {
+    min-height: 350px;
+
+    padding: 40px;
+
+    border-right: 1px solid #292929;
+
+    background: #0c0c0c;
+
+    border-radius: 0;
+}
+
+.story-card:last-child {
+    border-right: 0;
+}
+
+.card-kicker {
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+}
+
+.story-card h2 {
+    margin: 25px 0;
+
+    font-size: 45px;
+
+    line-height: 0.95;
+
+    letter-spacing: -3px;
+
+    text-transform: uppercase;
+}
+
+.story-card h2 span {
+    color: #555;
+}
+
+.story-card p {
+    max-width: 600px;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+.big-stat {
+    font-size: 110px;
+
+    line-height: 1;
+
+    font-weight: 600;
+
+    letter-spacing: -8px;
+}
+
+.big-stat span {
+    color: #ff4d3d;
+}
+
+
+/* =========================
+   JOURNEY
+========================= */
+
+.journey {
+    border-top: 1px solid #292929;
+}
+
+.timeline {
+    margin-top: 70px;
+}
+
+.timeline-item {
+    display: grid;
+
+    grid-template-columns: 120px 1fr;
+
+    gap: 40px;
+
+    padding: 30px 0;
+
+    border-top: 1px solid #292929;
+}
+
+.timeline-item:last-child {
+    border-bottom: 1px solid #292929;
+}
+
+.year {
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 10px;
+}
+
+.timeline-item h3 {
+    font-size: 21px;
+
+    text-transform: uppercase;
+
+    letter-spacing: -0.5px;
+}
+
+.timeline-item p {
+    margin-top: 7px;
+
+    color: #666;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   LEARNING
+========================= */
+
+.learning {
+    border-top: 1px solid #292929;
+}
+
+.learning-layout {
+    display: grid;
+
+    grid-template-columns: 0.7fr 1.3fr;
+
+    gap: 100px;
+}
+
+.learning-list {
+    border-top: 1px solid #292929;
+}
+
+.learning-list div {
+    display: grid;
+
+    grid-template-columns: 45px 1fr 20px;
+
+    padding: 16px 0;
+
+    border-bottom: 1px solid #292929;
+
+    color: #999;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 11px;
+}
+
+.learning-list div span {
+    color: #555;
+}
+
+.learning-list div b {
+    color: #ff4d3d;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   OUTSIDE TERMINAL
+========================= */
+
+.outside-inner {
+    position: relative;
+
+    padding: 130px 30px;
+
+    text-align: center;
+
+    background: #111;
+
+    border: 1px solid #292929;
+
+    border-radius: 0;
+
+    overflow: hidden;
+}
+
+.outside-inner::before {
+    content: "LEO";
+
+    position: absolute;
+
+    top: -50px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 220px;
+
+    font-weight: bold;
+
+    color: #151515;
+
+    pointer-events: none;
+}
+
+.outside-inner>* {
+    position: relative;
+
+    z-index: 2;
+}
+
+.outside h2 {
+    margin: 25px 0;
+
+    font-size: clamp(40px, 6vw, 75px);
+
+    line-height: 0.9;
+
+    letter-spacing: -5px;
+
+    text-transform: uppercase;
+}
+
+.outside h2 span {
+    color: #ff4d3d;
+}
+
+.outside p {
+    color: #666;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    border-top: 1px solid #292929;
+}
+
+.contact-box {
+    padding: 70px 0;
+
+    background: transparent;
+
+    border: 0;
+
+    border-radius: 0;
+
+    border-bottom: 1px solid #292929;
+}
+
+.contact h2 {
+    font-size: clamp(70px, 11vw, 150px);
+
+    line-height: 0.8;
+
+    letter-spacing: -9px;
+
+    text-transform: uppercase;
+}
+
+.contact h2 span {
+    color: #ff4d3d;
+}
+
+.contact-box>p {
+    max-width: 500px;
+
+    margin: 45px 0;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+.contact-links {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    border-top: 1px solid #292929;
+}
+
+.contact-links a {
+    padding: 20px 0;
+
+    border-right: 1px solid #292929;
+}
+
+.contact-links a:not(:first-child) {
+    padding-left: 20px;
+}
+
+.contact-links a:last-child {
+    border-right: 0;
+}
+
+.contact-links small {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #ff4d3d;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+}
+
+.contact-links strong {
+    color: #999;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 30px 6%;
+
+    border-top: 1px solid #292929;
+
+    color: #555;
+
+    font-family: "DM Mono", monospace;
+
+    font-size: 9px;
+
+    text-transform: uppercase;
+}
+
+footer div {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+footer strong {
+    color: #888;
+
+    font-weight: normal;
+}
+
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.nav-links.show {
+    display: flex;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-links,
+    .resume-btn {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    section {
+        width: 90%;
+
+        padding: 100px 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding-top: 130px;
+
+        gap: 50px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+
+        letter-spacing: -5px;
+    }
+
+    .hero-visual {
+        height: auto;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project {
+        grid-template-columns: 50px 1fr;
+
+        gap: 20px;
+    }
+
+    .project p {
+        grid-column: 2;
+    }
+
+    .project-tags,
+    .project-links {
+        grid-column: 2;
+    }
+
+    .beyond-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-card {
+        border-right: 0;
+
+        border-bottom: 1px solid #292929;
+    }
+
+    .learning-layout {
+        grid-template-columns: 1fr;
+
+        gap: 50px;
+    }
+
+    .contact-links {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-links a {
+        border-right: 0;
+
+        border-bottom: 1px solid #292929;
+
+        padding: 15px 0 !important;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .hero h1 {
+        font-size: 52px;
+
+        letter-spacing: -4px;
+    }
+
+    .section-heading h2 {
+        font-size: 45px;
+    }
+
+    .project {
+        grid-template-columns: 1fr;
+    }
+
+    .project p,
+    .project-tags,
+    .project-links {
+        grid-column: auto;
+    }
+
+    .project h3 {
+        margin-top: 20px;
+    }
+
+    .outside h2 {
+        font-size: 40px;
+    }
+
+    .contact h2 {
+        font-size: 65px;
+    }
+
+}
